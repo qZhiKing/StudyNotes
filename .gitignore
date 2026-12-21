@@ -1,1 +1,18 @@
-*.pyc
+# 环境变量与密钥（最重要）
+.env
+.env.*
+!.env.example
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 其他常见
+*.log
+.DS_Store
