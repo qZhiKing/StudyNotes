@@ -94,12 +94,12 @@ Text Embedding 模型通常将一整段文本编码为固定维度的向量。�
 
 ### 4.3 两者的区别
 
-| 对比维度 | Token Embedding | Text Embedding |
-|---|---|---|
-| 主要用途 | 模型内部表示 | 文本语义表示 |
-| 输入 | Token ID | 文本 |
-| 输出 | 每个 Token 的向量 | 整段文本的向量 |
-| 典型用途 | Transformer 计算 | 语义检索、聚类、推荐 |
+| 对比维度 | Token Embedding   | Text Embedding       |
+| -------- | ----------------- | -------------------- |
+| 主要用途 | 模型内部表示      | 文本语义表示         |
+| 输入     | Token ID          | 文本                 |
+| 输出     | 每个 Token 的向量 | 整段文本的向量       |
+| 典型用途 | Transformer 计算  | 语义检索、聚类、推荐 |
 
 Text Embedding 不能简单理解为把 Token Embedding 数组拼接起来。模型通常会经过上下文编码和池化等处理，形成固定长度表示。
 
@@ -418,18 +418,18 @@ Embedding 更关注语义相似度，但对订单编号、手机号、产品型�
 
 ## 十一、本课知识总结
 
-| 核心概念 | 需要理解的内容 |
-|---|---|
-| Embedding | 将数据映射为数值向量 |
-| Vector | 有序数值组成的向量 |
-| Dimension | 向量的维度 |
-| Token Embedding | 模型内部的 Token 初始向量表示 |
-| Text Embedding | 整段文本的向量表示 |
-| Transformer | 对 Token 表示进行上下文编码 |
-| Pooling | 将 Token 级表示汇总为文本表示 |
-| Cosine Similarity | 衡量两个向量方向的相似程度 |
-| Normalization | 将向量缩放到单位长度 |
-| Semantic Search | 根据文本语义相似度检索内容 |
+| 核心概念          | 需要理解的内容                |
+| ----------------- | ----------------------------- |
+| Embedding         | 将数据映射为数值向量          |
+| Vector            | 有序数值组成的向量            |
+| Dimension         | 向量的维度                    |
+| Token Embedding   | 模型内部的 Token 初始向量表示 |
+| Text Embedding    | 整段文本的向量表示            |
+| Transformer       | 对 Token 表示进行上下文编码   |
+| Pooling           | 将 Token 级表示汇总为文本表示 |
+| Cosine Similarity | 衡量两个向量方向的相似程度    |
+| Normalization     | 将向量缩放到单位长度          |
+| Semantic Search   | 根据文本语义相似度检索内容    |
 
 核心知识链路：
 
